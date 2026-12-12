@@ -27,6 +27,7 @@ public class Main {
 
             String choice = input.nextLine();
             try {
+
                 switch (choice) {
                     case "1":
                         for (LibraryItem item : manager.getAllItems()) {

@@ -1,0 +1,4 @@
+Book|B001|The Great Gatsby|F. Scott Fitzgerald|Fiction|180|true|Begol
+Book|B002|1984|George Orwell|Dystopian|328|false|
+Magazine|M001|National Geographic|Various|285|January 2024|false|
+Magazine|M002|Gamal Madkoor|Various|199|N/A|true|Madkoor

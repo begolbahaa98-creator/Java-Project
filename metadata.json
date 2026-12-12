@@ -1,5 +1,0 @@
-{
-  "name": "Library Management System",
-  "description": "Library Management System demonstrating OOP concepts (Abstraction, Inheritance, Encapsulation, and Polymorphism) with live search, filtering, CRUD operations, borrowing/returning, and late fee calculation.",
-  "requestFramePermissions": []
-}
